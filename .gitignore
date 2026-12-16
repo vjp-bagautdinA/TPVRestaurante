@@ -1,0 +1,9 @@
+# Compilados y archivos locales de Maven / NetBeans
+target/
+nbactions.xml
+nb-configuration.xml
+
+# Credenciales y archivos sensibles (NUNCA subir a Git)
+config.properties
+serviceAccountKey.json
+*.env

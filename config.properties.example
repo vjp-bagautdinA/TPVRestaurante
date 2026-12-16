@@ -1,0 +1,4 @@
+FIREBASE_API_KEY=tu_api_key_de_firebase
+GOOGLE_CLIENT_ID=tu_client_id_de_google
+GOOGLE_CLIENT_SECRET=tu_client_secret_de_google
+FIREBASE_SERVICE_ACCOUNT_PATH=serviceAccountKey.json
